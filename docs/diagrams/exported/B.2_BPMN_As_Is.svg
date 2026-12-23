@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="640" viewBox="0 0 1360 640" style="font-family: Arial, Helvetica, sans-serif; background:#FFFFFF;">
+  
+<defs>
+  <marker id="seqArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+  </marker>
+  <marker id="msgStart" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7">
+    <circle cx="5" cy="5" r="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="1.3"/>
+  </marker>
+  <marker id="msgEnd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M 0 1 L 9 5 L 0 9 z" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/>
+  </marker>
+  <marker id="dataArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#000000" stroke-width="1.3"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="1360" height="640" fill="#FFFFFF"/>
+  <text x="680" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">BPMN 2.0 As-Is — Operasional Manual Fair Running Club (Model Awal / Asumsi)</text>
+  <text x="680" y="47" text-anchor="middle" font-size="11.5" font-style="italic" fill="#444444">Belum terintegrasi sistem — perlu diverifikasi melalui observasi langsung bersama Coach</text>
+
+  <!-- Pool 1: Calon Member / Member -->
+  <rect x="24" y="68" width="1140" height="190" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/><rect x="24" y="68" width="32" height="190" fill="#F2F2F2" stroke="#000000" stroke-width="1.4"/><text x="40" y="163" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="bold" fill="#000000" transform="rotate(-90, 40, 163)">Calon Member / Member</text>
+
+  <circle cx="95" cy="130" r="16" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/><text x="95" y="160" text-anchor="middle" font-size="10.5" fill="#000000">Mulai Daftar</text>
+  <rect x="145" y="102" width="130" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="153" y="115" font-size="10" font-weight="bold" fill="#444444">U</text><text x="210" y="126" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Ajukan bergabung</text><text x="210" y="140" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">ke klub</text>
+  <rect x="310" y="102" width="135" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="318" y="115" font-size="10" font-weight="bold" fill="#444444">U</text><text x="377.5" y="126" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Kirim data via</text><text x="377.5" y="140" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">chat / tatap muka</text>
+
+  <circle cx="540" cy="130" r="16" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/><text x="540" y="160" text-anchor="middle" font-size="10.5" fill="#000000">Mulai Latihan</text>
+  <rect x="595" y="102" width="125" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="603" y="115" font-size="10" font-weight="bold" fill="#444444">U</text><text x="657.5" y="126" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Melakukan sesi</text><text x="657.5" y="140" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">latihan lari</text>
+  <rect x="760" y="102" width="150" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="768" y="115" font-size="10" font-weight="bold" fill="#444444">U</text><text x="835" y="126" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Kirim laporan /</text><text x="835" y="140" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">screenshot via chat</text>
+
+  <rect x="955" y="102" width="120" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="963" y="115" font-size="10" font-weight="bold" fill="#444444">U</text><text x="1015" y="126" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Terima program</text><text x="1015" y="140" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">latihan via chat</text>
+  <circle cx="1118" cy="130" r="16" fill="#FFFFFF" stroke="#000000" stroke-width="3.6"/><text x="1118" y="160" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#000000">Selesai</text>
+
+  <path d="M 111 130 L 145 130" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 275 130 L 310 130" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 556 130 L 595 130" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 720 130 L 760 130" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 1075 130 L 1102 130" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+
+  <!-- Pool 2: Coach -->
+  <rect x="24" y="326" width="1140" height="225" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/><rect x="24" y="326" width="32" height="225" fill="#F2F2F2" stroke="#000000" stroke-width="1.4"/><text x="40" y="438.5" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="bold" fill="#000000" transform="rotate(-90, 40, 438.5)">Coach</text>
+
+  <rect x="110" y="366" width="140" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="118" y="379" font-size="10" font-weight="bold" fill="#444444">U</text><text x="180" y="390" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Terima &amp; catat data</text><text x="180" y="404" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">pendaftar manual</text>
+  <polygon points="305,374 325,394 305,414 285,394" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><path d="M 299 388 L 311 400 M 311 388 L 299 400" stroke="#000000" stroke-width="2"/><text x="305" y="366" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#000000">Data lengkap?</text>
+  <rect x="240" y="466" width="130" height="54" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="248" y="479" font-size="10" font-weight="bold" fill="#444444">U</text><text x="305" y="489" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Minta data</text><text x="305" y="503" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">tambahan</text>
+  <rect x="390" y="366" width="140" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="398" y="379" font-size="10" font-weight="bold" fill="#444444">U</text><text x="460" y="390" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Catat anggota di</text><text x="460" y="404" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">daftar terpisah</text>
+  <circle cx="568" cy="394" r="16" fill="#FFFFFF" stroke="#000000" stroke-width="3.6"/><text x="568" y="424" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#000000">Terdaftar</text>
+
+  <rect x="620" y="456" width="140" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="628" y="469" font-size="10" font-weight="bold" fill="#444444">U</text><text x="690" y="480" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Ingatkan Member</text><text x="690" y="494" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">belum lapor</text>
+  <rect x="760" y="366" width="135" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="768" y="379" font-size="10" font-weight="bold" fill="#444444">U</text><text x="827.5" y="390" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Kumpulkan laporan</text><text x="827.5" y="404" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">manual</text>
+  <rect x="925" y="366" width="115" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="933" y="379" font-size="10" font-weight="bold" fill="#444444">U</text><text x="982.5" y="390" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Susun program</text><text x="982.5" y="404" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">latihan</text>
+  <rect x="1055" y="366" width="95" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="1063" y="379" font-size="10" font-weight="bold" fill="#444444">U</text><text x="1102.5" y="390" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Kirim via</text><text x="1102.5" y="404" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">chat</text>
+
+  <path d="M 250 394 L 285 394" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 305 414 L 305 466" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/><rect x="262.5" y="432" width="39" height="15" fill="#FFFFFF"/><text x="282" y="440" text-anchor="middle" dominant-baseline="central" font-size="10.5" fill="#000000">Tidak</text>
+  <path d="M 325 394 L 390 394" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/><rect x="346.4" y="373" width="19.2" height="15" fill="#FFFFFF"/><text x="356" y="381" text-anchor="middle" dominant-baseline="central" font-size="10.5" fill="#000000">Ya</text>
+  <path d="M 530 394 L 552 394" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 895 394 L 925 394" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 1040 394 L 1055 394" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+
+  <!-- Data Store outside lanes -->
+  <g transform="translate(1209, 360)"><path d="M 0 11 A 56 11 0 0 0 112 11 L 112 58 A 56 11 0 0 1 0 58 Z" fill="#F5F5F5" stroke="#000000" stroke-width="1.4"/><ellipse cx="56" cy="11" rx="56" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="56" y="33" text-anchor="middle" font-size="9.5" fill="#000000">Chat /</text><text x="56" y="45" text-anchor="middle" font-size="9.5" fill="#000000">Spreadsheet /</text><text x="56" y="57" text-anchor="middle" font-size="9.5" fill="#000000">Catatan Manual</text></g>
+
+  <!-- Message Flows (dashed, hollow circle -> hollow triangle) -->
+  <path d="M 355 158 L 355 290 L 180 290 L 180 366" fill="none" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4" marker-start="url(#msgStart)" marker-end="url(#msgEnd)"/><rect x="217.6" y="274" width="100.8" height="15" fill="#FFFFFF"/><text x="268" y="282" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-style="italic" fill="#000000">Data pendaftaran</text>
+  <path d="M 240 493 L 80 493 L 80 295 L 330 295 L 330 158" fill="none" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4" marker-start="url(#msgStart)" marker-end="url(#msgEnd)"/><rect x="112.5" y="290" width="95" height="15" fill="#FFFFFF"/><text x="160" y="298" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-style="italic" fill="#000000">Permintaan data</text>
+  <path d="M 835 158 L 835 366" fill="none" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4" marker-start="url(#msgStart)" marker-end="url(#msgEnd)"/><rect x="790.4" y="282" width="89.2" height="15" fill="#FFFFFF"/><text x="835" y="290" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-style="italic" fill="#000000">Laporan manual</text>
+  <path d="M 690 456 L 690 278 L 790 278 L 790 158" fill="none" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4" marker-start="url(#msgStart)" marker-end="url(#msgEnd)"/><rect x="684.6" y="262" width="100.8" height="15" fill="#FFFFFF"/><text x="735" y="270" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-style="italic" fill="#000000">Pengingat manual</text>
+  <path d="M 1102 366 L 1102 290 L 1015 290 L 1015 158" fill="none" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4" marker-start="url(#msgStart)" marker-end="url(#msgEnd)"/><rect x="1007.6" y="274" width="100.8" height="15" fill="#FFFFFF"/><text x="1058" y="282" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-style="italic" fill="#000000">Program via chat</text>
+
+  <!-- Data Associations (dotted) routed cleanly without crossing task text -->
+  <path d="M 460 422 L 460 535 L 1265 535 L 1265 440" fill="none" stroke="#000000" stroke-width="1.15" stroke-dasharray="2.5,3" marker-end="url(#dataArrow)"/>
+  <path d="M 835 102 L 835 82 L 1265 82 L 1265 360" fill="none" stroke="#000000" stroke-width="1.15" stroke-dasharray="2.5,3" marker-end="url(#dataArrow)"/>
+  <path d="M 1150 394 L 1208 394" fill="none" stroke="#000000" stroke-width="1.15" stroke-dasharray="2.5,3" marker-end="url(#dataArrow)"/>
+
+  
+  <g transform="translate(24, 582)" font-size="10" fill="#000000">
+    <rect x="0" y="0" width="900" height="32" fill="#FAFAFA" stroke="#CCCCCC" stroke-width="1"/>
+    <circle cx="22" cy="16" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.3"/><text x="35" y="20">Start</text>
+    <circle cx="84" cy="16" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="2.8"/><text x="97" y="20">End</text>
+    <rect x="135" y="8" width="24" height="16" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/><text x="165" y="20">Task</text>
+    <polygon points="215,8 223,16 215,24 207,16" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/><text x="230" y="20">Exclusive Gateway (X)</text>
+    <line x1="365" y1="16" x2="405" y2="16" stroke="#000000" stroke-width="1.3" marker-end="url(#seqArrow)"/><text x="413" y="20">Sequence Flow</text>
+    <line x1="510" y1="16" x2="555" y2="16" stroke="#000000" stroke-width="1.3" stroke-dasharray="5,3" marker-start="url(#msgStart)" marker-end="url(#msgEnd)"/><text x="563" y="20">Message Flow (Antar-Pool)</text>
+    <line x1="715" y1="16" x2="755" y2="16" stroke="#000000" stroke-width="1.2" stroke-dasharray="2.5,3" marker-end="url(#dataArrow)"/><text x="763" y="20">Data Association</text>
+  </g>
+</svg>

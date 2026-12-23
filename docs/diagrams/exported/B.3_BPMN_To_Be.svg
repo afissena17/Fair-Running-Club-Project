@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="760" viewBox="0 0 1380 760" style="font-family: Arial, Helvetica, sans-serif; background:#FFFFFF;">
+  
+<defs>
+  <marker id="seqArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+  </marker>
+  <marker id="msgStart" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7">
+    <circle cx="5" cy="5" r="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="1.3"/>
+  </marker>
+  <marker id="msgEnd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M 0 1 L 9 5 L 0 9 z" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/>
+  </marker>
+  <marker id="dataArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#000000" stroke-width="1.3"/>
+  </marker>
+</defs>
+  <rect x="0" y="0" width="1380" height="760" fill="#FFFFFF"/>
+  <text x="690" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">BPMN 2.0 To-Be — Alur Proses Usulan Fair Running Club Management System</text>
+  <text x="690" y="47" text-anchor="middle" font-size="11.5" font-style="italic" fill="#444444">Pool Internal Fair Running Club (3 Lane) terpisah penuh dari Pool Eksternal Layanan Sportwatch (*bersyarat Technology Spike Gate)</text>
+
+  <!-- Pool 1: Fair Running Club with 3 lanes -->
+  <rect x="24" y="68" width="1330" height="470" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/><rect x="24" y="68" width="32" height="470" fill="#F2F2F2" stroke="#000000" stroke-width="1.4"/><text x="40" y="303" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="bold" fill="#000000" transform="rotate(-90, 40, 303)">Fair Running Club</text><rect x="56" y="68" width="1298" height="145" fill="#FFFFFF" stroke="#000000" stroke-width="1.1"/><rect x="56" y="68" width="26" height="145" fill="#FAFAFA" stroke="#000000" stroke-width="1.1"/><text x="69" y="140.5" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="bold" fill="#000000" transform="rotate(-90, 69, 140.5)">Member / Calon</text><rect x="56" y="213" width="1298" height="175" fill="#FFFFFF" stroke="#000000" stroke-width="1.1"/><rect x="56" y="213" width="26" height="175" fill="#FAFAFA" stroke="#000000" stroke-width="1.1"/><text x="69" y="300.5" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="bold" fill="#000000" transform="rotate(-90, 69, 300.5)">Sistem Web</text><rect x="56" y="388" width="1298" height="150" fill="#FFFFFF" stroke="#000000" stroke-width="1.1"/><rect x="56" y="388" width="26" height="150" fill="#FAFAFA" stroke="#000000" stroke-width="1.1"/><text x="69" y="463" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="bold" fill="#000000" transform="rotate(-90, 69, 463)">Coach</text>
+
+  <!-- Lane 1: Member / Calon Member -->
+  <circle cx="120" cy="138" r="16" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/><text x="120" y="168" text-anchor="middle" font-size="10.5" fill="#000000">Mulai</text>
+  <rect x="168" y="110" width="136" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="176" y="123" font-size="10" font-weight="bold" fill="#444444">U</text><text x="236" y="127" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Daftar 3 jalur &amp;</text><text x="236" y="141" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">pilih paket</text><text x="236" y="155" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">(PR/Casis)</text>
+  <rect x="435" y="110" width="135" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="443" y="123" font-size="10" font-weight="bold" fill="#444444">U</text><text x="502.5" y="134" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Hubungkan akun</text><text x="502.5" y="148" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Sportwatch</text>
+  <rect x="675" y="110" width="145" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="683" y="123" font-size="10" font-weight="bold" fill="#444444">U</text><text x="747.5" y="134" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Isi laporan manual &amp;</text><text x="747.5" y="148" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">unggah bukti</text>
+  <rect x="1125" y="110" width="135" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="1133" y="123" font-size="10" font-weight="bold" fill="#444444">U</text><text x="1192.5" y="127" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Lihat program,</text><text x="1192.5" y="141" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">jadwal, &amp;</text><text x="1192.5" y="155" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">notifikasi</text>
+  <circle cx="1306" cy="138" r="16" fill="#FFFFFF" stroke="#000000" stroke-width="3.6"/><text x="1306" y="168" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#000000">Selesai</text>
+
+  <!-- Lane 2: Sistem Web -->
+  <rect x="168" y="250" width="136" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="176" y="263" font-size="10" font-weight="bold" fill="#444444">S</text><text x="236" y="267" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Simpan Pending &amp;</text><text x="236" y="281" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Snap (jika</text><text x="236" y="295" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">berbayar)</text>
+  <rect x="330" y="298" width="125" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="338" y="311" font-size="10" font-weight="bold" fill="#444444">S</text><text x="392.5" y="322" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Webhook SHA-512 /</text><text x="392.5" y="336" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Keputusan Atlet</text>
+  <rect x="490" y="232" width="125" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="498" y="245" font-size="10" font-weight="bold" fill="#444444">S</text><text x="552.5" y="256" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Normalisasi data</text><text x="552.5" y="270" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">aktivitas*</text>
+  <rect x="490" y="306" width="125" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="498" y="319" font-size="10" font-weight="bold" fill="#444444">S</text><text x="552.5" y="330" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Cek ID eksternal</text><text x="552.5" y="344" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">&amp; duplikasi</text>
+  <rect x="640" y="306" width="115" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="648" y="319" font-size="10" font-weight="bold" fill="#444444">S</text><text x="697.5" y="330" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Simpan Activity</text><text x="697.5" y="344" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">resmi</text>
+  <rect x="768" y="232" width="122" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="776" y="245" font-size="10" font-weight="bold" fill="#444444">S</text><text x="829" y="256" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Simpan laporan</text><text x="829" y="270" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Pending</text>
+  <rect x="780" y="306" width="125" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="788" y="319" font-size="10" font-weight="bold" fill="#444444">S</text><text x="842.5" y="330" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Cek duplikasi &amp;</text><text x="842.5" y="344" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">tampilkan antrean</text>
+  <rect x="932" y="268" width="130" height="62" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="940" y="281" font-size="10" font-weight="bold" fill="#444444">S</text><text x="997" y="295" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Transaksi status &amp;</text><text x="997" y="309" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Activity Manual</text>
+  <rect x="1080" y="268" width="118" height="62" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="1088" y="281" font-size="10" font-weight="bold" fill="#444444">S</text><text x="1139" y="295" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Generate jadwal</text><text x="1139" y="309" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">dari start_date</text>
+  <rect x="1214" y="268" width="112" height="62" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="1222" y="281" font-size="10" font-weight="bold" fill="#444444">S</text><text x="1270" y="288" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Kirim</text><text x="1270" y="302" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">notifikasi</text><text x="1270" y="316" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">in-app</text>
+
+  <!-- Lane 3: Coach -->
+  <rect x="168" y="434" width="128" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="176" y="447" font-size="10" font-weight="bold" fill="#444444">U</text><text x="232" y="458" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Tinjau antrean</text><text x="232" y="472" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Seleksi Atlet</text>
+  <polygon points="332,442 352,462 332,482 312,462" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><path d="M 326 456 L 338 468 M 338 456 L 326 468" stroke="#000000" stroke-width="2"/><text x="332" y="434" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#000000">Diterima?</text>
+  <rect x="385" y="434" width="125" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="393" y="447" font-size="10" font-weight="bold" fill="#444444">U</text><text x="447.5" y="458" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Aktifkan sebagai</text><text x="447.5" y="472" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Atlet</text>
+  <rect x="715" y="434" width="145" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="723" y="447" font-size="10" font-weight="bold" fill="#444444">U</text><text x="787.5" y="458" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Tinjau bukti &amp; cek</text><text x="787.5" y="472" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">duplikasi</text>
+  <polygon points="902,442 922,462 902,482 882,462" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><path d="M 896 456 L 908 468 M 908 456 L 896 468" stroke="#000000" stroke-width="2"/><text x="902" y="434" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#000000">Valid?</text>
+  <rect x="1068" y="434" width="140" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="1076" y="447" font-size="10" font-weight="bold" fill="#444444">U</text><text x="1138" y="458" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Buat &amp; bagikan</text><text x="1138" y="472" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">program latihan</text>
+
+  <!-- Sequence Flows internal -->
+  <path d="M 136 138 L 168 138" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 233 166 L 233 250" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 230 306 L 230 434" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 296 462 L 312 462" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 352 462 L 385 462" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/><rect x="358.4" y="441" width="19.2" height="15" fill="#FFFFFF"/><text x="368" y="449" text-anchor="middle" dominant-baseline="central" font-size="10.5" fill="#000000">Ya</text>
+  <path d="M 332 442 L 332 326 L 330 326" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/><rect x="290.5" y="368" width="39" height="15" fill="#FFFFFF"/><text x="310" y="376" text-anchor="middle" dominant-baseline="central" font-size="10.5" fill="#000000">Tidak</text>
+  <path d="M 448 434 L 448 354 L 430 354" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 455 326 L 472 326 L 472 372 L 1270 372 L 1270 330" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+
+  <path d="M 552 288 L 552 306" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 615 334 L 640 334" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 697 362 L 697 372 L 1270 372 L 1270 330" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+
+  <path d="M 748 166 L 748 200 L 829 200 L 829 232" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 829 288 L 829 306" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 810 362 L 810 434" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 860 462 L 882 462" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 922 462 L 997 462 L 997 330" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/><rect x="948.4" y="441" width="19.2" height="15" fill="#FFFFFF"/><text x="958" y="449" text-anchor="middle" dominant-baseline="central" font-size="10.5" fill="#000000">Ya</text>
+  <path d="M 902 442 L 902 299 L 932 299" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/><rect x="862.5" y="372" width="39" height="15" fill="#FFFFFF"/><text x="882" y="380" text-anchor="middle" dominant-baseline="central" font-size="10.5" fill="#000000">Tidak</text>
+  <path d="M 1062 299 L 1080 299" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 1138 434 L 1138 330" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 1198 299 L 1214 299" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 1270 268 L 1270 196 L 1192 196 L 1192 166" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+  <path d="M 1260 138 L 1290 138" fill="none" stroke="#000000" stroke-width="1.35" marker-end="url(#seqArrow)"/>
+
+  <!-- Pool 2: External Midtrans & Garmin/COROS -->
+  <rect x="24" y="588" width="1330" height="100" fill="#FFFFFF" stroke="#000000" stroke-width="1.8"/><rect x="24" y="588" width="32" height="100" fill="#F2F2F2" stroke="#000000" stroke-width="1.4"/><text x="40" y="638" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="bold" fill="#000000" transform="rotate(-90, 40, 638)">Layanan Eksternal</text>
+  <rect x="82" y="610" width="250" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="90" y="623" font-size="10" font-weight="bold" fill="#444444">S</text><text x="207" y="634" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Midtrans Snap &amp; Webhook SHA-512</text><text x="207" y="648" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">(PR/Casis)</text>
+  <rect x="355" y="610" width="290" height="56" rx="8" ry="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.4"/><text x="363" y="623" font-size="10" font-weight="bold" fill="#444444">S</text><text x="500" y="634" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">Otorisasi OAuth resmi &amp; sediakan data</text><text x="500" y="648" text-anchor="middle" dominant-baseline="central" font-size="11.5" fill="#000000">aktivitas (*Spike Gate)</text>
+  <text x="690" y="632" font-size="11" font-style="italic" fill="#333333">* PR &amp; Casis aktif otomatis via Midtrans; Atlet seleksi Coach.</text>
+  <text x="690" y="650" font-size="11" font-style="italic" fill="#333333">Bila API Garmin/COROS belum live, laporan manual tetap aktif.</text>
+
+  <!-- Cross-Pool Message Flows -->
+  <path d="M 210 306 L 210 610" fill="none" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4" marker-start="url(#msgStart)" marker-end="url(#msgEnd)"/><rect x="144.1" y="558" width="71.8" height="15" fill="#FFFFFF"/><text x="180" y="566" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-style="italic" fill="#000000">Snap / Paid</text>
+  <path d="M 502 166 L 502 200 L 630 200 L 630 562 L 468 562 L 468 610" fill="none" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4" marker-start="url(#msgStart)" marker-end="url(#msgEnd)"/><rect x="408.1" y="558" width="71.8" height="15" fill="#FFFFFF"/><text x="444" y="566" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-style="italic" fill="#000000">OAuth izin*</text>
+  <path d="M 612 610 L 612 562 L 656 562 L 656 260 L 615 260" fill="none" stroke="#000000" stroke-width="1.3" stroke-dasharray="6,4" marker-start="url(#msgStart)" marker-end="url(#msgEnd)"/><rect x="631.8" y="558" width="112.39999999999999" height="15" fill="#FFFFFF"/><text x="688" y="566" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-style="italic" fill="#000000">Payload aktivitas*</text>
+
+  
+  <g transform="translate(24, 708)" font-size="10" fill="#000000">
+    <rect x="0" y="0" width="900" height="32" fill="#FAFAFA" stroke="#CCCCCC" stroke-width="1"/>
+    <circle cx="22" cy="16" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.3"/><text x="35" y="20">Start</text>
+    <circle cx="84" cy="16" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="2.8"/><text x="97" y="20">End</text>
+    <rect x="135" y="8" width="24" height="16" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/><text x="165" y="20">Task</text>
+    <polygon points="215,8 223,16 215,24 207,16" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/><text x="230" y="20">Exclusive Gateway (X)</text>
+    <line x1="365" y1="16" x2="405" y2="16" stroke="#000000" stroke-width="1.3" marker-end="url(#seqArrow)"/><text x="413" y="20">Sequence Flow</text>
+    <line x1="510" y1="16" x2="555" y2="16" stroke="#000000" stroke-width="1.3" stroke-dasharray="5,3" marker-start="url(#msgStart)" marker-end="url(#msgEnd)"/><text x="563" y="20">Message Flow (Antar-Pool)</text>
+    <line x1="715" y1="16" x2="755" y2="16" stroke="#000000" stroke-width="1.2" stroke-dasharray="2.5,3" marker-end="url(#dataArrow)"/><text x="763" y="20">Data Association</text>
+  </g>
+</svg>

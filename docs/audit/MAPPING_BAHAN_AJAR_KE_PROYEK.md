@@ -1,0 +1,43 @@
+# Pemetaan Bahan Ajar Dosen ke Proyek Fair Running Club
+
+**Tanggal Audit:** 21 Desember 2026  
+**Sumber Bahan Ajar:** `Jobsheet_Proyek_RPL3501_Revisi_2026.pdf` (225 halaman)  
+**Catatan:** Seluruh pemetaan membedakan ketentuan eksplisit dosen dari keputusan kebutuhan baseline Fair Running Club. Tidak ada isi contoh *SPKFK* yang disalin ke domain klub lari.
+
+---
+
+## 1. Tabel Pemetaan Lengkap Materi Dosen → Artefak Proyek
+
+| No | Pokok Materi Dosen (`Jobsheet RPL3501`) | Bukti Lokasi (Bab / Hlm.) | Bagian SRS yang Dipengaruhi | Diagram / Model Analisis yang Dipengaruhi | Bab Laporan Proyek yang Dipengaruhi | Metode Implementasi / Pengujian yang Dipengaruhi | Tindakan |
+|---:|---|---|---|---|---|---|---|
+| 1 | *Problem Framing*, pemisahan fakta/gejala/asumsi/solusi tersirat, *Stakeholder Power-Interest*, & *Value Proposition* (`T1`) | Bab 1 (hlm. 30–48; Rubrik hlm. 47) | Bab 1.1 (Tujuan), Bab 1.3 (Ruang Lingkup & Masalah), Bab 2.1 (Perspektif), Bab 2.3 (Kelas Pengguna), Bab 2.6 (Asumsi) | BPMN As-Is (`B.4`) vs BPMN To-Be (`B.5`) | BAB I (Latar Belakang, Identifikasi/Rumusan Masalah, Tujuan, Manfaat) & BAB III (Stakeholder) | Validasi awal bersama Coach/pengurus Fair Running Club | **Diterapkan** (wajib dilengkapi pada SRS revisi Tahap 2) |
+| 2 | Kualitas kebutuhan (atomik, *testable*, non-ambigu), rasional prioritas **MoSCoW**, **Acceptance Criteria (`Given–When–Then`)**, batas *In/Out-of-Scope*, **Success Metrics**, & **RTM** (`T2`) | Bab 2 (hlm. 50–61; Persyaratan hlm. 59; Rubrik hlm. 60) | Bab 1.3, Bab 4 (`FR-01`–`FR-42` & `UC-01`–`UC-17`), Bab 5 (NFR terukur), Bab 6.4 (Out-of-Scope MVP), Lampiran B.2 | Use Case (`B.3`), Activity (`B.6`), & pemetaan FR ↔ UC ↔ Diagram ↔ Entitas ↔ TC | BAB I (Batasan) & BAB III (Analisis Kebutuhan & RTM) | `TRACEABILITY_MATRIX`, kriteria penerimaan di `TEST_PLAN.md` & UAT | **Diterapkan** (lihat `KONFLIK-03` untuk penambahan AC & Success Metrics) |
+| 3 | *Project Governance*, perbedaan Mode A (Individu) vs Mode B (Kelompok), RACI, etika/privasi/lisensi, sanitasi data sensitif, & *Activity/Contribution Log* (`T3`) | Bab 3 (hlm. 62–73; hlm. 5 & 59; Rubrik hlm. 72) | Lembar Kendali Dokumen, Bab 5.3 (Keamanan), Bab 5.4 (Privasi), Bab 6.1 (Retensi) | Trust boundary privasi data pribadi & bukti laporan manual | BAB III (Tata Kelola Proyek) & Lampiran (Activity/Contribution Log) | **Tindakan segera:** sanitasi `LAPORAN\UTS\draft.pdf` hlm. 19 sebelum Git init; jangan hardcode secret/token | **Diterapkan** + **Perlu Keputusan** (konfirmasi Mode A vs Mode B — `KONFLIK-05`) |
+| 4 | *Tailoring* pendekatan pengembangan (Waterfall/Scrum/Kanban/Hibrida) & *Project Charter* (`T4`) | Bab 4 (hlm. 74–83; Rubrik hlm. 82) | Catatan Status & Lembar Kendali SRS | — | BAB III (Metode Pengembangan Hibrida/Iteratif berbasis OBE-CDIO + Gate 1 & Gate 2) | Strategi iterasi bertahap (Tahap 0–7 Master Prompt) | **Diterapkan** |
+| 5 | *Product Backlog*, WBS, prioritas, estimasi, & dependensi (`T5`) | Bab 5 (hlm. 84–94; Rubrik hlm. 93) | Lampiran B.2 (Prioritas MoSCoW & dependensi API eksternal) | — | BAB III (Perencanaan Jadwal / WBS bila diminta) | Tahap 5 (`IMPLEMENTATION_PLAN.md`: backlog Must/Should/Could + dependensi) | **Diterapkan (Tahap 5)** |
+| 6 | *Integrated Project Management Plan*: Release/Sprint Plan, **Risk Register**, Quality Plan, Configuration & Baseline Management (`T6`) | Bab 6 (hlm. 95–106; Rubrik hlm. 105) | Tabel Risiko & Mitigasi Awal (digabung dari `SKPL v1.0`), Riwayat Revisi & Changelog SRS | — | BAB III (Manajemen Risiko & Baseline) | Changelog SRS, kontrol versi Git & re-baseline terkendali | **Diterapkan** |
+| 7 | Arsitektur solusi, **Quality Attributes ISO/IEC 25010:2023**, integritas data, UI flow, API contract, *Trust Boundary*, **ADR (Architecture Decision Record)**, & Design Traceability (`T7`) | Bab 7 (hlm. 107–118; Rubrik hlm. 117) | Bab 3 (Antarmuka Eksternal), Bab 5 (`NFR-01`–`NFR-18`), Lampiran B (`B.7`–`B.10`) | ERD (`B.7`), Class Diagram BCE (`B.8`), Sequence (`B.9`), Wireframe (`B.10`) | BAB III (Perancangan Arsitektur, Basis Data, API, & Antarmuka) | Tahap 5 (`ARCHITECTURE.md`, `API_SPECIFICATION.md`, ADR arsitektur Modular Monolith & Integration Adapter) | **Diterapkan** |
+| 8 | Prototyping, **Technology Spike** (risiko teknis tinggi), Test Strategy berbasis risiko, DoR/DoD, & **Paket Bukti Design Gate/UTS** (`T8`) | Bab 8 (hlm. 119–129; Rubrik hlm. 128) | Lampiran C (`TBD` integrasi Garmin/COROS & aturan jadwal `Paused`), catatan `Must*` | Wireframe (`B.10`) sebagai prototipe awal alur layar | BAB III (Strategi Pengujian & Kelayakan Integrasi) | Verifikasi resmi API Garmin/COROS via *Technology Spike*; `TEST_PLAN.md` | **Diterapkan** (selaras keputusan baseline #4) |
+| 9 | Repository, branching, CI awal, & **Vertical Slice 1** (`T9`) | Bab 9 (hlm. 130–141; Rubrik hlm. 140) | — | — | BAB IV (Implementasi bertahap) | Tahap 6: inisialisasi Git, `.env.example`, `README.md`, CI/lint/build, slice Auth → Registrasi → Aktivitas | **Tahap Lanjutan (Tahap 5–6)** |
+| 10 | Code review, unit/integration testing, defect management, & sprint review (`T10`) | Bab 10 (hlm. 142–153; Rubrik hlm. 152) | — | — | BAB IV (Pengujian & Perbaikan Defect) | Unit/integration test pada logika kritis (authz, duplikasi, kalkulasi jadwal, validasi laporan) | **Tahap Lanjutan (Tahap 6)** |
+| 11 | *Change Request*, *Impact Analysis*, *Re-baseline*, & increment kedua (`T11`) | Bab 11 (hlm. 154–165; Rubrik hlm. 164) | Lembar Kendali Revisi & `CHANGELOG_SRS.md` | Update diagram bila ada perubahan baseline | BAB IV / Lampiran (Catatan Perubahan Rancangan vs Implementasi) | Pencatatan perubahan scope/kebutuhan tanpa mengubah baseline secara diam-diam | **Tahap Lanjutan (Tahap 2–7)** |
+| 12 | *System, Security, Performance Testing*, & *Staging Deployment* (`T12`) | Bab 12 (hlm. 166–178; Rubrik hlm. 177) | Bab 5 (`NFR-01`–`NFR-18`: target p95, Argon2id/bcrypt, HTTPS, RBAC backend, enkripsi token, validasi MIME) | — | BAB IV (Hasil Pengujian Sistem, Keamanan, & Performa Aktual) | Pengujian nyata (tanpa angka fiktif) untuk authorization, upload bukti, deduplikasi, & performa | **Tahap Lanjutan (Tahap 6–7)** |
+| 13 | **UAT**, *Usability Testing*, & perbaikan berbasis bukti (`T13`) | Bab 13 (hlm. 179–189; Rubrik hlm. 188) | — | — | BAB IV (Hasil UAT & Evaluasi Usability bersama Coach/Member) | Skenario UAT berdasarkan FR Prioritas Must & Acceptance Criteria | **Tahap Lanjutan (Tahap 6–7)** |
+| 14 | Finalisasi produk, production deployment, dokumentasi (README, Technical/User/Test Docs, Runbook), & **Project Dossier & Traceability Akhir** (`T14`) | Bab 14 (hlm. 190–202; Rubrik hlm. 201) | Bab 2.5 (Dokumentasi Pengguna) | — | BAB IV & Lampiran Akhir | `README.md`, Runbook, panduan Coach & Member, serta RTM final berbasis kode & bukti uji | **Tahap Lanjutan (Tahap 5 & 7)** |
+| 15 | *Professional Demo*, presentasi, **Claim-to-Evidence Matrix**, & demo fallback (`T15`) | Bab 15 (hlm. 203–213; Rubrik hlm. 212–213) | — | — | Presentasi sidang & BAB IV–V (kejujuran status fitur nyata vs terbatas) | Fallback mode laporan manual bila API Garmin/COROS belum dapat terhubung live | **Tahap Lanjutan (Tahap 7)** |
+| 16 | *Project Closure*, handover, retrospective, **Technical Debt Register**, & **CQI Roadmap** (`T16`) | Bab 16 (hlm. 214–225; Rubrik hlm. 224–225) | Bab 6.3 (Pengembangan Lanjutan) | — | BAB V (Kesimpulan yang menjawab tujuan & Saran berbasis keterbatasan/technical debt) | Daftar utang teknis & rekomendasi pengembangan pasca-MVP | **Tahap Lanjutan (Tahap 7)** |
+
+---
+
+## 2. Ringkasan Prioritas Penerapan untuk Tahap Berikutnya
+
+- **Langsung diterapkan pada Tahap 1 & Tahap 2 (SRS & Traceability):** Baris **1, 2, 3, 4, 6, 7, 8** (penguatan *problem framing*, Acceptance Criteria *Given-When-Then*, Success Metrics, RTM, ISO/IEC 25010:2023, Risk Register, *Technology Spike* note Garmin/COROS, dan kepatuhan privasi/sanitasi file).
+- **Diterapkan pada Tahap 4 (Kerangka Laporan Proyek):** Menyelaraskan kerangka BAB I–V agar sekaligus memenuhi persyaratan **Project Dossier** dan *Claim-to-Evidence Matrix* pada `Jobsheet` (Bab 14–16).
+- **Diterapkan pada Tahap 5–7 (Implementasi, Pengujian, & Laporan Final):** Baris **5, 9, 10, 11, 12, 13, 14, 15, 16**.
+
+---
+
+## 3. Catatan Materi yang Tidak Dimasukkan Langsung
+
+- **Contoh domain *SPKFK* (Sistem Pelaporan Kerusakan Fasilitas Kampus)** dalam *Jobsheet* tidak disalin; seluruh konsep hanya diadaptasi ke domain *Fair Running Club Management System*.
+- **Contoh jadwal 16 minggu generik** pada *Jobsheet* tidak dipaksakan sebagai tanggal kalender palsu apabila belum sesuai jadwal riil semester/proyek pengguna.

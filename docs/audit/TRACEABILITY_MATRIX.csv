@@ -1,0 +1,60 @@
+ID_Kebutuhan,Jenis,Modul_Kategori,Prioritas,Aktor,UC_Terkait,Entitas_DB,Endpoint_atau_Modul,Test_Case_ID,Status_v1_5
+FR-01,FR,Registrasi 3 Jalur,Must,Calon Member,UC-01,User;Registration;MemberProfile,POST /api/v1/auth/register,auth-schema.test.ts,Terimplementasi & Lulus Uji Unit
+FR-02,FR,Autentikasi (Login),Must,"Coach, Member",UC-02,User,POST /api/v1/auth/login,password.test.ts,Terimplementasi & Lulus Uji Unit
+FR-03,FR,Autentikasi (Logout),Must,"Coach, Member",UC-02,User,POST /api/v1/auth/logout,auth-schema.test.ts,Terimplementasi & Live UI
+FR-04,FR,Persetujuan Pendaftaran Atlet,Must,Coach,UC-03,Registration;User;Notification,POST /api/v1/registrations/[id]/{approve,reject},members-schema.test.ts,Terimplementasi & Live UI
+FR-05,FR,Penetapan Kategori 3 Jalur,Must,Coach,UC-03;UC-04,MemberProfile,PATCH /api/v1/members/[id]/category,members-schema.test.ts,Terimplementasi & Lulus Uji Unit
+FR-06,FR,Pengelolaan Profil,Must,"Coach, Member",UC-04,User;MemberProfile,GET/PATCH /api/v1/members/me,members-schema.test.ts,Terimplementasi & Live UI
+FR-07,FR,Koneksi Garmin (via Intervals.icu/.TCX),Must*,"Member, Intervals.icu",UC-05,SportwatchConnection,POST /api/v1/sportwatch/providers/intervals/connect,sportwatch.test.ts,Terbukti Live (i861840)
+FR-08,FR,Koneksi Strava/COROS (OAuth/.TCX),Must*,"Member, Strava",UC-05,SportwatchConnection,GET /api/v1/sportwatch/providers/[provider]/connect,sportwatch.test.ts,Terimplementasi & Lulus Uji Unit
+FR-09,FR,Sinkronisasi Aktivitas Nyata,Must*,"Sistem, Provider",UC-06,SportwatchConnection;Activity,POST /api/v1/sportwatch/connections/[id]/sync,sportwatch.test.ts,Terbukti Live (Cron i861840)
+FR-10,FR,Status Sinkronisasi,Should,Member,UC-05;UC-06,SportwatchConnection,GET /api/v1/sportwatch/connections,sportwatch.test.ts,Terimplementasi & Live UI
+FR-11,FR,Pencegahan Duplikasi,Must,Sistem,UC-06,Activity,src/modules/sportwatch/file-parser.ts,sportwatch.test.ts,Terimplementasi & Lulus Uji Unit
+FR-12,FR,Pemutusan Koneksi,Must,Member,UC-07,SportwatchConnection,POST /api/v1/sportwatch/connections/[id]/disconnect,sportwatch.test.ts,Terimplementasi
+FR-13,FR,Penanganan Kegagalan Sinkronisasi,Should,Sistem,UC-06,SportwatchConnection;Notification,src/modules/sportwatch/service.ts,sportwatch.test.ts,Terimplementasi
+FR-14,FR,Pengiriman Laporan Manual,Must,Member,UC-08,ManualTrainingReport,POST /api/v1/manual-reports,activities.test.ts,Terimplementasi & Live UI
+FR-15,FR,Unggah Bukti Privat,Must,Member,UC-08,ActivityEvidence,GET /api/v1/evidence/[id]/view,file-storage.test.ts,Terimplementasi & Lulus Uji Unit
+FR-16,FR,Validasi Laporan Manual,Must,Coach,UC-09,ManualTrainingReport;Activity,POST /api/v1/manual-reports/[id]/{approve,reject},activities.test.ts,Terimplementasi & Live UI
+FR-17,FR,Pemeriksaan Duplikasi Manual,Must,"Sistem, Coach",UC-08;UC-09,ManualTrainingReport;Activity,src/modules/activities/,activities.test.ts,Terimplementasi & Lulus Uji Unit
+FR-18,FR,Riwayat Aktivitas Terpadu,Must,"Coach, Member",UC-10,Activity,GET /api/v1/activities,activities.test.ts,Terimplementasi & Live UI
+FR-19,FR,Penandaan Aktivitas Bermasalah,Should,Coach,UC-10;UC-15,Activity,PATCH /api/v1/activities/[id]/flag,activities.test.ts,Terimplementasi
+FR-20,FR,Pembuatan Program Latihan,Must,Coach,UC-11,TrainingProgram,POST /api/v1/programs,programs.test.ts,Terimplementasi & Live UI
+FR-21,FR,Template Program,Should,Coach,UC-12,ProgramTemplate;TemplateSession,GET/POST /api/v1/templates,programs.test.ts,Terimplementasi & Live UI
+FR-22,FR,Pengaturan Sesi Program,Must,Coach,UC-11,TrainingSession,src/modules/programs/,programs.test.ts,Terimplementasi & Lulus Uji Unit
+FR-23,FR,Kustomisasi Program,Should,Coach,UC-11;UC-12,TrainingProgram;TrainingSession,POST /api/v1/programs/[id]/customize,programs.test.ts,Terimplementasi
+FR-24,FR,Pembagian Program,Must,Coach,UC-13,ProgramAssignment,POST /api/v1/programs/[id]/assign,programs.test.ts,Terimplementasi & Live UI
+FR-25,FR,Melihat Program,Must,Member,UC-14,TrainingProgram;ProgramAssignment,GET /api/v1/assignments,programs.test.ts,Terimplementasi & Live UI
+FR-26,FR,Pembentukan Jadwal Otomatis,Must,Sistem,UC-13;UC-14,TrainingSchedule,src/modules/programs/,programs.test.ts,Terimplementasi & Lulus Uji Unit
+FR-27,FR,Status Program & Assignment (Pause/Resume),Must,"Coach, Sistem",UC-16,TrainingProgram;ProgramAssignment,PATCH /api/v1/assignments/[id]/status,programs.test.ts,Terimplementasi & Lulus Uji Unit
+FR-28,FR,Dashboard Coach,Must,Coach,UC-15,Multiple,GET /api/v1/dashboard/coach,monitoring.test.ts,Terimplementasi & Live UI
+FR-29,FR,Monitoring Anggota,Must,Coach,UC-15,Activity;TrainingSchedule,GET /api/v1/monitoring/members/[id],monitoring.test.ts,Terimplementasi & Live UI
+FR-30,FR,Evaluasi Latihan,Must,Coach,UC-15,ProgramEvaluation,GET/POST /api/v1/evaluations,monitoring.test.ts,Terimplementasi & Live UI
+FR-31,FR,Riwayat Program,Should,"Coach, Member",UC-14;UC-15,TrainingProgram;ProgramAssignment,GET /api/v1/assignments,programs.test.ts,Terimplementasi
+FR-32,FR,Ringkasan Progres Member,Should,"Coach, Member",UC-15,Activity,src/modules/monitoring/,monitoring.test.ts,Terimplementasi & Lulus Uji Unit
+FR-33,FR,Dashboard Member,Must,Member,UC-14;UC-17,Multiple,GET /api/v1/dashboard/member,monitoring.test.ts,Terimplementasi & Live UI
+FR-34,FR,Melihat Jadwal,Must,Member,UC-14,TrainingSchedule,GET /api/v1/schedules,programs.test.ts,Terimplementasi & Live UI
+FR-35,FR,Isolasi Riwayat Pribadi,Must,Member,UC-10,Activity,GET /api/v1/activities,activities.test.ts,Terimplementasi
+FR-36,FR,Ringkasan Status Integrasi,Should,Member,UC-05,SportwatchConnection,GET /api/v1/dashboard/member,sportwatch.test.ts,Terimplementasi & Live UI
+FR-37,FR,Notifikasi Pendaftaran,Must,Sistem,UC-03;UC-17,Notification,src/modules/notifications/,features.test.ts,Terimplementasi
+FR-38,FR,Notifikasi Program,Must,Sistem,UC-13;UC-17,Notification,src/modules/notifications/,features.test.ts,Terimplementasi
+FR-39,FR,Notifikasi Validasi Laporan,Must,Sistem,UC-09;UC-17,Notification,src/modules/notifications/,features.test.ts,Terimplementasi
+FR-40,FR,Notifikasi Sinkronisasi,Should,Sistem,UC-06;UC-17,Notification,src/modules/notifications/,features.test.ts,Terimplementasi
+FR-41,FR,Manajemen Akun Member,Should,Coach,UC-04,User,PATCH /api/v1/members/[id]/status,members-schema.test.ts,Terimplementasi
+FR-42,FR,Akses Data Latihan Pembinaan,Must,Coach,UC-10;UC-15,Activity;ManualTrainingReport,GET /api/v1/activities,activities.test.ts,Terimplementasi
+FR-43,FR,Katalog 5 Paket & Jadwal GOR/UNP,Must,"Publik, Calon Member",UC-01;UC-18,MembershipPackage,GET /api/v1/packages,payments.test.ts,Terimplementasi & Live UI
+FR-44,FR,Transaksi Pembayaran Midtrans Snap,Must,"Calon Member, Midtrans",UC-18,PaymentTransaction,GET/POST /api/v1/payments/[orderId],payments.test.ts,Terbukti Live (Sandbox)
+FR-45,FR,Webhook SHA-512 & Aktivasi Otomatis,Must,"Sistem, Midtrans",UC-18,PaymentTransaction;User;Registration,POST /api/v1/payments/midtrans/webhook,payments.test.ts,Terimplementasi & Lulus Uji Unit
+FR-46,FR,Rekap Transaksi Pembayaran Coach,Must,Coach,UC-19,PaymentTransaction,GET /api/v1/payments,payments.test.ts,Terimplementasi & Live UI
+FR-47,FR,Masa Aktif & Perpanjangan Paket Bulanan,Must,Member,UC-20,MemberProfile;PaymentTransaction,POST /api/v1/payments/renew,features.test.ts,Terimplementasi & Live UI
+FR-48,FR,Unduh Invoice Pembayaran PDF 1.4,Must,"Member, Coach",UC-20,PaymentTransaction,GET /api/v1/payments/[orderId]/invoice,features.test.ts,Terbukti (%PDF-1.4 3.616 B)
+FR-49,FR,Grafik Tren 8 Minggu & Ekspor CSV,Must,"Member, Coach",UC-21,Activity;PaymentTransaction,GET /api/v1/exports/{payments,monitoring/[memberId]},features.test.ts,Terimplementasi & Live UI
+FR-50,FR,Ubah & Lupa/Reset Password Aman,Must,"Member, Coach",UC-22,PasswordResetToken;User,POST /api/v1/auth/{change,forgot,reset}-password,crypto.test.ts;password.test.ts,Terimplementasi & Live UI
+FR-51,FR,Notifikasi Eksternal Email & WhatsApp,Should,"Sistem, Resend, Fonnte",UC-22,ExternalNotificationLog,GET /api/v1/notifications/outbound,features.test.ts,Siap (butuh API key produksi)
+FR-52,FR,Sportwatch Nyata & Cron Auto-Sync,Must,"Member, Sistem",UC-05;UC-06;UC-22,SportwatchConnection;Activity,POST /api/v1/cron/sportwatch-sync,sportwatch.test.ts,Terbukti Live (i861840)
+NFR-01..04,NFR,Performance Efficiency,Must,"Coach, Member",UC-01..UC-22,Semua,—,Belum Ukur k6,Terbuka (TD-03)
+NFR-05,NFR,Security (Password Hash bcryptjs),Must,"Coach, Member",UC-01;UC-02,User,src/lib/auth.ts,password.test.ts,Terbukti
+NFR-06,NFR,Security (HTTPS/TLS Produksi),Must,Sistem,UC-01..UC-22,—,Deployment,Belum Deploy,Terbuka (TD-02)
+NFR-07,NFR,Security (RBAC & Anti-IDOR Backend),Must,"Coach, Member",UC-02..UC-22,Semua,src/lib/auth.ts,auth-schema.test.ts,Terbukti
+NFR-08,NFR,Security (Enkripsi Token AES-256-GCM),Must,Sistem,UC-05..UC-07,SportwatchConnection,src/lib/crypto.ts,crypto.test.ts,Terbukti
+NFR-09,NFR,Security (Validasi MIME & Storage Privat),Must,Member,UC-08,ActivityEvidence,src/lib/file-storage.ts,file-storage.test.ts,Terbukti
+NFR-10..18,NFR,Reliability/Usability/Maintainability,Must/Should,Sistem,UC-01..UC-22,Semua,ci.yml;DESIGN.md,Vitest + tsc + build,Sebagian Terbuka (UAT TD-01)
